@@ -3,11 +3,11 @@ Je vais créer deux voitures qui vont sortir l'une après l'autre avec leur prop
 ## 2. outils
 Je vais importer des photos libres de droit de deux véhicules, une image de fond écran et une image en première personne. En ce qui concerne les sons que je vais mettre, je vais les prendre d'un site qui s'appelle Myinstants.
 ## Sources
-Voitures 1:
-Voitures 2:
-Feux:
-Fond d'écran:
-Main:
-intérieur voiture 2 en première personne viens de L'IA, soit, chatGPT modifié avec des demandes précise car je ne trouvais pas l'image que je voulais sur microsoft edge.
-Drapeau de fin:
-Sons: https://www.myinstants.com/fr/index/fr/
+**Voitures 1**:
+**Voitures 2**:
+**Feux**:
+**Fond d'écran**:
+**Main**:
+L'intérieur de la deuxième voiture en première personne viens de L'IA, soit, chatGPT modifié avec des demandes précise car je ne trouvais pas l'image que je voulais sur microsoft edge.
+**Drapeau de fin**:
+**Sons**: https://www.myinstants.com/fr/index/fr/
